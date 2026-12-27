@@ -1,0 +1,368 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    display: flex;
+    justify-content: space-evenly;
+    height: 70px;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.301);
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 150px;
+}
+.home{
+    text-decoration: underline;
+    color: black;
+}
+li{
+    cursor: pointer;
+}
+.sect-1{
+    background-image: url(images/Images1.jpg);
+    background-size: cover;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 30px;
+    animation-name: bbg;
+    animation-iteration-count: infinite;
+    animation-duration: 30s;
+}
+@keyframes bbg{
+    10%{
+        background-image: url(images/game1.jpg);
+    }
+    20%{
+        background-image: url(images/game3.jpg);
+    }
+    30%{
+        background-image: url(images/game4.jpg);
+    }
+    40%{
+        background-image: url(images/game5.jpg);
+    }
+    50%{
+        background-image: url(images/game6.jpg);
+    }
+    60%{
+        background-image: url(images/game7.jpg);
+    }
+}
+.wrat{
+    display: block;
+}
+.started{
+    height: 30px;
+    width: 120px;
+    border: none;
+    background-color: white;
+    border-radius: 20px;
+    margin-bottom: 106px;
+    cursor: pointer;
+    animation-name: blink;
+    animation-duration: 0.15s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes blink{
+    20%{
+        opacity: 0;
+    }
+    30%{
+        opacity: 1;   
+    }
+}
+.develop{
+    color: white;
+    margin-bottom: 10px;
+}
+.lorem{
+    color: white;
+    margin-bottom: 10px;
+}
+.game{
+    text-align: center;
+    padding-top: 80px;
+}
+.circle{
+    height: 25px;
+    background-color: rgb(196, 186, 186);
+    width: 25px;
+    border-radius: 100%;
+}
+.circ{
+    height: 25px;
+    background-color: white;
+    width: 25px;
+    border-radius: 100%;
+}
+.cut{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.sect-2{
+    height: 200px;
+    text-align: center;
+    background-color: white;
+    height: 200px;
+}
+.to{
+    color: darkblue;
+}
+.line2{
+    width: 30px;
+    border: 2px solid darkblue;
+    margin-bottom: 10px;
+    justify-self: center;
+}
+.lorem2{
+    width: 550px;
+    margin-bottom: 10px;
+    justify-self: center;
+}
+.read{
+    height: 30px;
+    width: 100px;
+    border-radius: 20px;
+    border: 2px solid darkblue;
+    cursor: pointer;
+    animation: frblink infinite 0.15s;
+}
+@keyframes frblink{
+    20%{
+        opacity: 0;
+    }
+}
+.story{
+    height: 200px;
+    width: 280px;
+    background-color: blue;
+    text-align: center;
+}
+.redo{
+    height: 50px;
+    width: 50px;
+    margin-bottom: 10px;
+}
+.lorem3{
+    color: white;
+}
+.ory{
+    color: white;
+    margin-bottom: 10px;
+}
+.sin{
+    color: white;
+    margin-bottom: 10px;
+}
+.vis{
+    color: white;
+    margin-bottom: 10px;
+}
+.sect-3{
+    display: flex;
+    justify-content: center;    
+}
+.tory{
+    background-color: black;
+    width: 280px;
+    text-align: center;
+}
+.serfice{
+    color: blue;
+    margin-bottom: 5px;
+}
+.line3{
+    width: 30px;
+    border: 2px solid darkblue;
+    justify-self: center;
+    margin-bottom: 10px;
+}
+.serf{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.design{
+    width: 250px;
+    height: 50px;
+    background-color: rgb(243, 236, 236);
+    border-radius: 22px 0px 0px 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.web{
+    color: blue;
+    font-size: 13px;
+}
+.eve{
+    border: 1px solid blue;
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+}
+.system{
+    width: 38px;
+    height: 38px;
+    margin-left: 6px;
+    margin-top: 7px;
+}
+.div-1{
+    display: flex;
+    gap: 20px ;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.div-2{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.div-3{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.dar{
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    border: 1px solid white;
+    justify-self: center;
+}
+.sect-6{
+    background-color: blue;
+    height: 130px;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding: 20px 0;
+}
+.calendar{
+    width: 30px;
+    height: 30px;
+    margin-left: 9.67px;
+    margin-top: 8px;
+}
+.twelve{
+    font-size: 40px;
+    margin-top: 10px;
+    
+}
+.year{
+    color: white;
+}
+.plus{
+    text-align: center;
+    margin-left: 10px;
+}
+.lorem4{
+    color: black;
+}
+.refer{
+    margin-bottom: 5px;
+}
+.line4{
+    width: 22px;
+    border: 1px solid darkblue;
+}
+.iju{
+    font-weight: bold;
+    font-size: 15px;
+    color: blue;
+}
+.sect-7{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.ment{
+    display: flex;
+    align-items: center;
+    gap: 20px   ;
+    margin-top: 25px;
+    color: blue;
+}
+.diamond{
+    height: 20px;
+    width: 20px;
+}
+.cross{
+    width: 300px;
+    height: 180px;
+}
+.gaming{
+    display: flex;
+    justify-content: center;
+}
+.spire{
+    display: flex;
+    justify-content: center;
+}
+.sect-8{
+    margin-top: 20px;
+}
+.owl{
+    height: 130px;
+    width: 150px;
+    border: 2px solid white;
+    border-radius: 50px 0px 0px 50px;
+}
+.sect-9{
+    background-color: blue;
+    height: 140px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    padding-top: 50px;
+}
+.klakpad{
+    border-radius: 50px 0px 0px 50px;
+    height: 130px;
+    width: 150px;
+}
+.yaghan{
+    color: white;
+}
+.lorem5{
+    color: white;
+}
+.jayden{
+    margin-top: 10px;
+}
+.lorem6{
+    margin-bottom: 10px;
+    color: white;
+}
+.fin{
+    animation-name: fik;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+}
+
+@keyframes fik{
+    10%{
+        transform: translateX(1000px);
+    }
+    20%{
+        transform: translateX(-1000px);
+    }
+}
+
+
+
+
+
+
+
